@@ -1,5 +1,6 @@
 # Road Map
 ##TODOs:
+* Allow mosh firewall rule (P1)
 * Integrate v2ray deployment with obfuscation
 * Integrate trojan
 * Disable Un-needed service for smaller footprint
